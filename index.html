@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0f1a">
+<meta name="description" content="走进《失序星环》的月纺夜庭、熔誓炉城与流沙圣廷。体验城市生活模拟、独立赛车实验，查看模块化建筑工具。">
+<meta property="og:title" content="失序星环 · 世界图册与开发实验">
+<meta property="og:image" content="https://louyuya.github.io/Shixu-StarRing/assets/moon.webp">
+<title>失序星环 · 世界图册与开发实验</title>
+<link rel="icon" href="assets/orbit.svg">
+<link rel="stylesheet" href="atlas.css">
+<script src="atlas.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M2 12H22M14 4 22 12 14 20"/></symbol>
+  <symbol id="view" viewBox="0 0 24 24"><path d="M3 10V3H10M14 3H21V10M21 14V21H14M10 21H3V14"/></symbol>
+</svg>
+<main>
+  <section class="atlas" id="atlas" aria-label="世界概念图册">
+    <div class="paintings">
+      <img class="active" src="assets/moon.webp" alt="弯月形的山脊悬在云海之上，月光照亮垂落的瀑布与栈道。" fetchpriority="high">
+      <img src="assets/forge.webp" alt="熔炉在深渊之上燃烧，铁桥纵横交织，连接层层工坊。" aria-hidden="true">
+      <img src="assets/noon.webp" alt="青色水渠环绕着金冠沙漏塔，两岸是暖白石砌成的长廊。" aria-hidden="true">
+    </div>
+    <header class="bar">
+      <a class="brand" href="#atlas" aria-label="失序星环首页"><img width="56" height="56" src="assets/orbit.svg" alt=""><span>失序星环</span></a>
+      <nav aria-label="主导航"><a href="#atlas">世界图册</a><a href="#lab">开发实验</a><a href="https://github.com/louyuya/Shixu-StarRing">GitHub <svg><use href="#out"/></svg></a></nav>
+    </header>
+    <div class="intro">
+      <div class="eyebrow"><i></i>开放世界动作角色扮演游戏 · 开发中</div>
+      <h1>失序星环</h1>
+      <p>穿行于十一国之间。你接下的每一份委托，<br>都可能改变一座城里某个人的日常。</p>
+      <div class="actions">
+        <a class="primary" href="https://louyuya.github.io/CityLife-Simulator/"><svg viewBox="0 0 20 20"><path d="M5 3 16 10 5 17Z" fill="currentColor"/></svg>试玩城市模拟</a>
+        <a href="#lab">探索开发实验 <svg class="down"><use href="#next"/></svg></a>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="legend">
+        <div class="plate" aria-live="polite" aria-atomic="true">
+          <span class="number"><b>01</b> / 03 &nbsp; · &nbsp; 地域概念图</span>
+          <h2 id="place">月纺夜庭 · 月弦天脊</h2>
+        </div>
+        <button class="expand" title="查看完整概念图" aria-label="查看完整概念图"><svg><use href="#view"/></svg></button>
+      </div>
+      <div class="chooser" role="group" aria-label="切换画面">
+        <button class="back" aria-label="上一幅"><svg><use href="#next"/></svg></button>
+        <button class="thumb" aria-label="月纺夜庭 · 月弦天脊" aria-pressed="true"><img src="assets/moon.webp" alt=""></button>
+        <button class="thumb" aria-label="熔誓炉城 · 黑铁心炉" aria-pressed="false"><img src="assets/forge.webp" alt=""></button>
+        <button class="thumb" aria-label="流沙圣廷 · 正午不落城" aria-pressed="false"><img src="assets/noon.webp" alt=""></button>
+        <button class="forward" aria-label="下一幅"><svg><use href="#next"/></svg></button>
+      </div>
+    </div>
+    <noscript><p><a href="assets/moon.webp">月纺夜庭</a> · <a href="assets/forge.webp">熔誓炉城</a> · <a href="assets/noon.webp">流沙圣廷</a></p></noscript>
+  </section>
+  <section id="lab" class="lab">
+    <div class="eyebrow"><i></i>DEVELOPMENT LAB</div>
+    <h2>开发实验</h2>
+    <p class="note">两个浏览器原型，一套装配工具。它们可以独立运行，不是《失序星环》的整合试玩版。</p>
+    <article>
+      <a class="preview" href="https://louyuya.github.io/CityLife-Simulator/" aria-label="打开城市生活模拟器"><img loading="lazy" src="assets/city.jpg" alt="城市生活模拟器界面"></a>
+      <div><span class="number">01 &nbsp; / &nbsp; NPC SIMULATION</span>
+        <h3>城市生活模拟器</h3>
+        <p>从一杯水开始。跟着一名居民出门、到岗、汲水、付款，再切换到万人城市，观察生产与运输怎样支撑城里的日常。</p>
+        <div class="actions"><a href="https://louyuya.github.io/CityLife-Simulator/">在线体验 <svg><use href="#out"/></svg></a><a href="https://github.com/louyuya/CityLife-Simulator">查看源码</a></div>
+      </div>
+    </article>
+    <article>
+      <a class="preview" href="https://louyuya.github.io/Tidal-Run-WebGL/" aria-label="打开潮汐公路"><img loading="lazy" src="assets/tidal.jpg" alt="潮汐公路 WebGL 车库"></a>
+      <div><span class="number">02 &nbsp; / &nbsp; WEBGL RACING</span>
+        <h3>潮汐公路</h3>
+        <p>一场独立的赛车实验。选一条赛道，和五名电脑车手同场竞速，或独自挑战计时金牌。使用电脑键盘，按 Enter 发车。</p>
+        <div class="actions"><a href="https://louyuya.github.io/Tidal-Run-WebGL/">在线试玩 <svg><use href="#out"/></svg></a><a href="https://github.com/louyuya/Tidal-Run-WebGL">查看源码</a></div>
+      </div>
+    </article>
+    <article>
+      <a class="preview plan" href="https://github.com/louyuya/AI-Modular-Building" aria-label="查看建筑模块化工具"><img loading="lazy" src="assets/joint.svg" alt="两块墙板对接的几何示意图"></a>
+      <div><span class="number">03 &nbsp; / &nbsp; BUILDING TOOLS</span>
+        <h3>建筑模块化工具</h3>
+        <p>从两块墙板开始试拼。只用 Python 标准库，检查接缝、法线与扭转角，提前找出装配表里的偏差。</p>
+        <div class="actions"><a href="https://github.com/louyuya/AI-Modular-Building">查看工具与示例 <svg><use href="#out"/></svg></a></div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer><a href="#atlas">回到图册 ↑</a><small>© 2026 louyuya　·　概念图使用 AI 辅助创作，非引擎实机画面。<a href="https://github.com/louyuya/Shixu-StarRing#使用范围">使用范围</a></small></footer>
+<dialog aria-labelledby="full-caption">
+  <img alt="">
+  <div><strong id="full-caption"></strong><form method="dialog"><button autofocus>关闭 ×</button></form></div>
+</dialog>
+</body>
+</html>
